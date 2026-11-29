@@ -959,20 +959,20 @@
          "isPépite":false
       },
       {
-         "id":61,
-         "name":"Le 13 & 3",
-         "lat":47.21485229324983, 
-         "lng":-1.5528336910866851,
-         "rating":"B",
-         "color":"#b5dabe",
-         "pdlmc_price":"5,3€",
-         "description":"Le 13 et 3 se situe au milieu de la place Bouffay, un super emplacement au soleil une bonne partie de la journée. ☀️L'intérieur est plus petit mais plein de charme, un petit peu plus que les autre",
-         "ig_link":"https://www.instagram.com/nantes_en_180_bars/p/CpaqCRDIDaV/",
+         "id":35,
+         "name":"Le 13&3",
+         "lat":47.21489452759064, 
+         "lng":-1.5528365402397812,
+         "rating":"Pépite",
+         "color":"#193f21",
+         "pdlmc_price":"4,5€",
+         "description":"Le 13&3 se situe au milieu de la place Bouffay, un super emplacement avec une grande terrasse au soleil une bonne partie de l",
+         "ig_link":"https://www.instagram.com/p/DgVa0YgDX_n/?hl=fr&img_index=1",
          "photos":[
-            "photos/13 et 3.webp"
+            "photos/13_3.webp"
          ],
-         "isPépite":false,
-         "types": ["terrasse-au-soleil"]
+         "isPépite":true,
+         "types": ["terrasse-au-soleil", "flechettes"]
       },
       {
          "id":62,
