@@ -50,6 +50,21 @@
          "isPépite":false
       },
       {
+         "id":83,
+         "name":"Aux 3 Corbeaux",
+         "lat":47.20664092495636,
+         "lng":-1.5491835071878626,
+         "rating":"B",
+         "color":"#b5dabe",
+         "pdlmc_price":"4,5€",
+         "description":"Bienvenue dans le Bar à Sorcières de Nantes : Aux 3 Corbeaux . 🧙‍♀️ Situé au nord de l’Ile de Nantes, Aux 3 Corbeaux tu es transporté da",
+         "ig_link":"https://www.instagram.com/p/DgqBOC2jR8D/?hl=fr&img_index=1",
+         "photos":[
+            "photos/Aux3corbeaux.webp"
+         ],
+         "isPépite":false
+      },
+      {
          "id":5,
          "name":"Bagadou",
          "lat":47.212625467377514,
