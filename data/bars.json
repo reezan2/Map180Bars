@@ -1364,6 +1364,22 @@
          "types": ["cocktail"]
       },
       {
+         "id":111,
+         "name":"L'Univers Café",
+         "lat":47.21304473435132,
+         "lng":-1.5616977775465213,
+         "rating":"C",
+         "color":"#f4c280",
+         "pdlmc_price":"8,50€",
+         "description":"L'Univers, c’est un bar speakeasy situé juste à côté de la Place Graslin ! La terrasse est assez grande et sympa. L’intérieur lui, est cosy, dans une ambiance jazz, un peu plus som",
+         "ig_link":"https://www.instagram.com/p/DhLe6JwDcI_/?hl=fr&img_index=1",
+         "photos":[
+            "photos/L'Universcafé.webp"
+         ],
+         "isPépite":false,
+         "types": ["cocktail"]
+      },
+      {
          "id":85,
          "name":"Le Lieu Unique",
          "lat":47.21546499610793,
