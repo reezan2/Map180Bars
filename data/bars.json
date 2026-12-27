@@ -379,6 +379,22 @@
          "types": ["flechettes"]
       },
       {
+         "id":177,
+         "name":"Track N'Art",
+         "lat":47.21351021047972,
+         "lng":-1.5534228382832773,
+         "rating":"C",
+         "color":"#f4c280",
+         "pdlmc_price":"5€",
+         "description":"Il peut interroger lorsqu’on passe devant, il a l’air tout petit, un peu chelou.. on a testé Track N’Art et on vous le présente !",
+         "ig_link":"https://www.instagram.com/p/DhdgwRCDSsw/?img_index=1",
+         "photos":[
+            "photos/Tracknart.webp"
+         ],
+         "isPépite":false,
+         "types": ["flechettes"]
+      },
+      {
          "id":25,
          "name":"Coco Bandit",
          "lat":47.2138914781245,
